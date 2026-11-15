@@ -848,3 +848,37 @@ directory = "_maps/bubber/automapper/templates/wawastation/"
 required_map = "wawastation.dmm"
 coordinates = [108, 122, 1]
 trait_name = "Station"
+
+# GS13 EDIT START
+# IceBoxStation Icecats Camp Lower Level
+[templates.snaxi_icecats_lower]
+map_files = ["iceboxstation_icecats_lower.dmm"]
+directory = "_maps/bubber/automapper/templates/IceBoxStation/"
+required_map = "Snaxi.dmm"
+coordinates = [202, 16, 1]
+trait_name = "Station"
+
+# IceBoxStation Icecats Camp Upper Level
+[templates.snaxi_icecats_upper]
+map_files = ["iceboxstation_icecats_upper.dmm"]
+directory = "_maps/bubber/automapper/templates/IceBoxStation/"
+required_map = "Snaxi.dmm"
+coordinates = [202, 16, 2]
+trait_name = "Station"
+
+# IceBoxStation SW Persistence
+[templates.snaxi_persistence]
+map_files = ["iceboxstation_persistence.dmm"]
+directory = "_maps/bubber/automapper/templates/IceBoxStation/"
+required_map = "Snaxi.dmm"
+coordinates = [1, 186, 1]
+trait_name = "Station"
+
+# IceBoxStation SW Persistence Roof
+[templates.snaxi_persistence_roof]
+map_files = ["iceboxstation_persistence_roof.dmm"]
+directory = "_maps/bubber/automapper/templates/IceBoxStation/"
+required_map = "Snaxi.dmm"
+coordinates = [1, 186, 2]
+trait_name = "Station"
+# GS13 END EDIT
